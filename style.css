@@ -1,0 +1,174 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background: #141024;
+    width: 100%;
+    height: 980px;
+    
+    color: white;
+}
+
+.header_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+
+}
+
+header ul{
+    display: flex;
+    gap: 30px;
+  list-style: none;
+
+}
+
+.img1{
+    width: 663PX;
+}
+
+.header_main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 900px;   
+    gap: 70px;
+    height: 800px;
+  
+    flex-direction: column;
+}
+
+.text1{
+    font-size: 70px;
+}
+
+.p_text{
+    margin-right: 180px;
+}
+.header_btn{
+    background: red;
+    width: 200px;
+    height: 70px;
+    color: white;
+    margin-right: 340px;
+}
+
+.img1{
+    width: 600px;
+    margin-left: 900px;
+    margin-top: -900px;
+}
+
+.main_container{
+    background: white;
+    height: 500px;
+    padding: 0 200px;
+    padding-top: 100px;
+}
+
+.p1 {
+    font-size: 30px;
+}
+
+
+.main_flex{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+
+.hill{
+    margin-top: 10px;
+    
+}
+.main_flex h2 {
+    color: #D52027;
+    font-size: 70px;
+}
+.main_flex p{
+color: #141024B2;
+}
+
+.section_main{
+    background-color: #e4e2e2;
+    height: 400px;
+    padding: 0 200px;
+    padding-top: 100px;
+}
+
+.section_div{
+         display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+
+.h2 {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.course h2{
+margin-bottom: 20px;
+}
+
+.course p {
+    color: #141024;
+}
+
+.section_main2{
+    height: 800px;
+    padding: 0 200px;
+    padding-top: 100px;
+}
+
+.person{
+    margin-top: 40px;
+    width: 280px;
+}
+
+.person h3{
+    margin-top: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    margin-left: 30px;
+    font-weight: bold;
+}
+
+.person p{
+    margin-top: 10px;
+    color: #141024;
+    margin-bottom: 20px;
+    font-family:  "Poppins", sans-serif;
+}
+
+.person a {
+    text-decoration: none;
+    color: #D52027;
+}
+
+.people {
+    display: flex;
+    justify-content: space-between;
+}
+.footer{
+        height: 190px;
+    padding: 0 200px;
+    padding-top: 100px;
+    background: #141024;
+    color: #FFFFFF;
+}
+
+.footer_main {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.title p{
+    margin-top: 10px;
+}
+
